@@ -1,3 +1,4 @@
+// Revision pass: steady rendering checked line by line.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { deflateSync } from "node:zlib";
 
